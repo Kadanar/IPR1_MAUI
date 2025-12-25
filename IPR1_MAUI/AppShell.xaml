@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="IPR1_MAUI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:IPR1_MAUI"
+    xmlns:views="clr-namespace:IPR1_MAUI.Views"
+    Title="IPR1_MAUI">
+
+    <ShellContent
+        Title="Главная"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+    <ShellContent
+        Title="Задание 1"
+        ContentTemplate="{DataTemplate views:ProgressPage}"
+        Route="ProgressPage" />
+
+    <ShellContent
+        Title="Задание 2"
+        ContentTemplate="{DataTemplate views:CurrencyConverterPage}"
+        Route="CurrencyConverterPage" />
+
+</Shell>

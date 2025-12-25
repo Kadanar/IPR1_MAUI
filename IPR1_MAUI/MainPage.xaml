@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="IPR1_MAUI.MainPage"
+             Title="Главное меню">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20">
+
+            <Label Text="Индивидуальная практическая работа №1" 
+                   FontSize="28" 
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="{StaticResource Primary}" />
+
+            <Label Text="Инструменты и средства программирования (часть 2)" 
+                   FontSize="18"
+                   HorizontalOptions="Center" 
+                   Margin="0,0,0,30" />
+
+            <!-- Карточка задания 1 -->
+            <Frame BorderColor="LightGray" 
+                   CornerRadius="10" 
+                   Padding="20"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="Задание 1" 
+                           FontSize="22" 
+                           FontAttributes="Bold" />
+
+                    <Label Text="Прогресс-бар и вычисление интеграла" 
+                           FontSize="16" />
+
+                    <Label Text="• Вычисление интеграла sin(x) от 0 до 1
+• Асинхронное выполнение
+• ProgressBar с отображением прогресса
+• Кнопка отмены" 
+                           LineHeight="1.5" />
+
+                    <Button Text="Перейти к заданию 1" 
+                            Clicked="OnTask1Clicked"
+                            HeightRequest="50"
+                            BackgroundColor="{StaticResource Primary}"
+                            TextColor="White"
+                            CornerRadius="25" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Карточка задания 2 -->
+            <Frame BorderColor="LightGray" 
+                   CornerRadius="10" 
+                   Padding="20"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="Задание 2" 
+                           FontSize="22" 
+                           FontAttributes="Bold" />
+
+                    <Label Text="Конвертер валют" 
+                           FontSize="16" />
+
+                    <Label Text="• Курсы валют Нацбанка РБ
+• Конвертация валют
+• Выбор даты
+• Работа с API" 
+                           LineHeight="1.5" />
+
+                    <Button Text="Перейти к заданию 2" 
+                            Clicked="OnTask2Clicked"
+                            HeightRequest="50"
+                            BackgroundColor="{StaticResource Primary}"
+                            TextColor="White"
+                            CornerRadius="25" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label Text="БГУИР" 
+                   FontSize="14"
+                   HorizontalOptions="Center"
+                   Margin="0,30,0,0"
+                   TextColor="Gray" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
